@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+svg {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.shape {
+  stroke-width: 5px;
+}
+
+
+#square {
+  stroke: #e74c3c;
+  fill: #f1c40f;
+}
+
+
+#rectangle {
+  stroke: #3498db;
+  fill: #2ecc71;
+}
+
+
+#circle {
+  stroke: #9b59b6;
+  fill: #e67e22;
+}
+
+
+#ellipse {
+  stroke: #1abc9c;
+  fill: #f39c12;
+}
+
+.animated {
+  animation: colorChange 5s infinite ease-in-out;
+}
+
+@keyframes colorChange {
+  0%   { stroke: #1abc9c; fill: #f39c12; }
+  20%  { stroke: #e74c3c; fill: #f1c40f; }
+  40%  { stroke: #3498db; fill: #2ecc71; }
+  60%  { stroke: #9b59b6; fill: #e67e22; }
+  80%  { stroke: #34495e; fill: #ecf0f1; }
+  100% { stroke: #1abc9c; fill: #f39c12; }
+}
